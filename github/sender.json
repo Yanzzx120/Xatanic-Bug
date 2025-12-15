@@ -1,4 +1,9 @@
 {
   "server": "Active",
-  "data": []
+  "data": [
+    {
+      "command": ".iphonecrash 624845548454",
+      "status": "pending"
+    }
+  ]
 }
